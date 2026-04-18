@@ -1,0 +1,37 @@
+Readme.md
+# Application properties (contains passwords & secrets)
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# Maven build output
+target/
+
+# IDE files - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE files - Eclipse
+.classpath
+.project
+.settings/
+
+# IDE files - VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploaded images (don't commit user-uploaded files)
+src/main/resources/static/img/category_img/*
+src/main/resources/static/img/product_img/*
+
+# Keep the folders but not the files inside
+!src/main/resources/static/img/category_img/.gitkeep
+!src/main/resources/static/img/product_img/.gitkeep
